@@ -1,0 +1,40 @@
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+.virtual_documents/
+
+# Python / кэш / результаты проверок
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Виртуальные окружения и локальные секреты
+.venv/
+venv/
+env/
+envs/
+.conda/
+.env
+.env.*
+.streamlit/secrets.toml
+
+# macOS / редакторы
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+__MACOSX/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# model.pickle намеренно включается в репозиторий.
+test_app.py

@@ -1,0 +1,8 @@
+# Проверено локально: Python 3.14.4, Conda classic-ml.
+# Версии численных библиотек совпадают с окружением сохранённого pickle.
+streamlit==1.68.0
+scikit-learn==1.9.1
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+matplotlib==3.11.2
